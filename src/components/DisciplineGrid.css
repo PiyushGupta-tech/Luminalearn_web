@@ -1,0 +1,113 @@
+.disciplines {
+  padding: clamp(3.5rem, 7vw, 5rem) 0;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+  margin-bottom: 0.4rem;
+}
+
+.disciplines__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.disciplines__head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+  color: var(--text-main);
+}
+
+.disciplines__sub {
+  color: var(--text-muted);
+  max-width: 380px;
+  font-size: 0.94rem;
+}
+
+.disciplines__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.95rem;
+}
+
+.discipline-tile {
+  padding: 1.15rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: left;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.discipline-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-primary);
+  background: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.discipline-tile__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--brand-mint);
+  color: var(--brand-primary);
+  flex-shrink: 0;
+}
+
+.discipline-tile__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.discipline-tile__body strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--text-main);
+}
+
+.discipline-tile__body small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.1rem;
+}
+
+.discipline-tile__count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  color: var(--brand-primary);
+}
+
+@media (max-width: 960px) {
+  .disciplines__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .disciplines__grid {
+    grid-template-columns: 1fr;
+  }
+}
