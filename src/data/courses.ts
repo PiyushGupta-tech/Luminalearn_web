@@ -1,3 +1,4 @@
+import { assetUrl } from "../lib/assetUrl";
 import { EDCEPTA_COURSES } from "./edceptaProducts";
 
 export type Category =
@@ -288,7 +289,7 @@ export const YOURSKILLS_COURSES: Course[] = [
     description: "Character art, color theory, and portfolio pieces.",
     tags: ["Illustration", "Color", "Portfolio"],
     accent: "#ff5a1f",
-    image: "/images/digital-illustration-masterclass.jpg",
+    image: assetUrl("/images/digital-illustration-masterclass.jpg"),
     source: "YourSkills Catalog",
   },
   {
@@ -527,7 +528,7 @@ export const YOURSKILLS_COURSES: Course[] = [
     description: "SEO, funnels, content systems, and growth experiments.",
     tags: ["Marketing", "SEO", "Growth"],
     accent: "#ff5a1f",
-    image: "/images/digital-marketer-accelerator.jpg",
+    image: assetUrl("/images/digital-marketer-accelerator.jpg"),
     source: "YourSkills Catalog",
   },
   {

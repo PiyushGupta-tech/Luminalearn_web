@@ -1,3 +1,4 @@
+import { assetUrl } from "../lib/assetUrl";
 import type { Course } from "./courses";
 
 export const EDCEPTA_COURSES: Course[] = [
@@ -1741,7 +1742,7 @@ export const EDCEPTA_COURSES: Course[] = [
       "Python"
     ],
     "accent": "#2de0c8",
-    "image": "/images/data-science-ml.jpg",
+    "image": assetUrl("/images/data-science-ml.jpg"),
     "source": "Edcepta Catalog"
   }
 ];

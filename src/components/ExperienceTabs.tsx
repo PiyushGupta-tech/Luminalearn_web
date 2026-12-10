@@ -1,3 +1,4 @@
+import { assetUrl } from "../lib/assetUrl";
 import { AnimatePresence, motion } from "framer-motion";
 import { Award, CheckCircle2, Compass, Layers, ShoppingCart, Sparkles } from "lucide-react";
 import { useState } from "react";
@@ -18,7 +19,7 @@ const tabs = [
       "Small-group live Q&A sessions with senior practitioners",
       "Downloadable study notes, architecture diagrams & cheat sheets",
     ],
-    image: "/images/learning-dashboard.png",
+    image: assetUrl("/images/learning-dashboard.png"),
   },
   {
     id: "paths",
@@ -31,7 +32,7 @@ const tabs = [
       "Self-paced lessons with lifetime access and curriculum refreshes",
       "Built-in Learner Portal to track enrollments and wishlisted programs",
     ],
-    image: "/images/vision-spotlight.png",
+    image: assetUrl("/images/vision-spotlight.png"),
   },
   {
     id: "certs",
@@ -44,7 +45,7 @@ const tabs = [
       "CompTIA A+, Network+, Security+, Linux+ & PenTest+ modules",
       "PMI PMP, CAPM & Agile Project Delivery foundations",
     ],
-    image: "/images/student-reading.jpg",
+    image: assetUrl("/images/student-reading.jpg"),
   },
 ];
 

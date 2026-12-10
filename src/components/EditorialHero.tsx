@@ -1,3 +1,4 @@
+import { assetUrl } from "../lib/assetUrl";
 import { motion } from "framer-motion";
 import { ArrowRight, Award, CheckCircle2, Search, Star, Users } from "lucide-react";
 import { useState, type FormEvent } from "react";
@@ -116,7 +117,7 @@ export function EditorialHero() {
             whileHover={{ y: -4 }}
             transition={{ type: "spring", stiffness: 260, damping: 24 }}
           >
-            <img src="/images/adult-education.jpg" alt="Learner working on a capstone project" />
+            <img src={assetUrl("/images/adult-education.jpg")} alt="Learner working on a capstone project" />
             <motion.div
               className="bento-photo__badge"
               animate={{ y: [0, -5, 0] }}
