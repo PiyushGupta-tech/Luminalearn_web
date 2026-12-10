@@ -62,7 +62,7 @@
 .exp-tab.is-active {
   border-color: var(--brand-primary);
   color: #ffffff;
-  box-shadow: 0 8px 20px rgba(39, 39, 42, 0.22);
+  box-shadow: 0 8px 20px rgba(10, 10, 10, 0.22);
 }
 
 .exp-panel {

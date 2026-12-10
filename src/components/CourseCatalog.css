@@ -63,7 +63,7 @@
 
 .catalog__search:focus-within {
   border-color: var(--brand-primary);
-  box-shadow: 0 0 0 4px rgba(39, 39, 42, 0.1);
+  box-shadow: 0 0 0 4px rgba(10, 10, 10, 0.1);
 }
 
 .catalog__search input {
@@ -177,7 +177,7 @@
 .course-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(39, 39, 42, 0.35);
+  border-color: rgba(10, 10, 10, 0.35);
 }
 
 .course-card__media {

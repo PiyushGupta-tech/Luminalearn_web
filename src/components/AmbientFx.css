@@ -8,58 +8,60 @@
   contain: layout paint;
 }
 
-/* ---------- Flowing glossy charcoal & silver-grey blur blobs ---------- */
+/* ---------- Flowing glossy ultra-blurry Zed black & silver blobs ---------- */
 .ambient-fx__blob {
   position: absolute;
   border-radius: 50%;
-  filter: blur(68px);
+  filter: blur(115px);
   will-change: transform;
   mix-blend-mode: multiply;
-  opacity: 0.34;
+  opacity: 0.38;
 }
 
 .ambient-fx__blob--a {
-  width: 56vmax;
-  height: 56vmax;
-  left: -10vmax;
-  top: -12vmax;
+  width: 64vmax;
+  height: 64vmax;
+  left: -14vmax;
+  top: -14vmax;
   background: radial-gradient(
-    circle,
-    rgba(39, 39, 42, 0.5) 0%,
-    rgba(82, 82, 91, 0.24) 38%,
-    rgba(39, 39, 42, 0) 72%
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(10, 10, 10, 0.56) 24%,
+    rgba(63, 63, 70, 0.28) 52%,
+    rgba(10, 10, 10, 0) 76%
   );
-  animation: ambient-flow-a 26s ease-in-out infinite;
+  animation: ambient-flow-a 28s ease-in-out infinite;
 }
 
 .ambient-fx__blob--b {
-  width: 52vmax;
-  height: 52vmax;
-  right: -8vmax;
-  bottom: -10vmax;
+  width: 60vmax;
+  height: 60vmax;
+  right: -12vmax;
+  bottom: -12vmax;
   background: radial-gradient(
-    circle,
-    rgba(63, 63, 70, 0.48) 0%,
-    rgba(113, 113, 122, 0.22) 40%,
-    rgba(63, 63, 70, 0) 72%
+    circle at 60% 60%,
+    rgba(255, 255, 255, 0.2) 0%,
+    rgba(20, 20, 20, 0.54) 26%,
+    rgba(82, 82, 91, 0.26) 54%,
+    rgba(20, 20, 20, 0) 76%
   );
-  animation: ambient-flow-b 32s ease-in-out infinite;
+  animation: ambient-flow-b 34s ease-in-out infinite;
 }
 
 .ambient-fx__blob--c {
-  width: 40vmax;
-  height: 40vmax;
-  left: 32%;
-  top: 26%;
-  opacity: 0.24;
+  width: 48vmax;
+  height: 48vmax;
+  left: 28%;
+  top: 24%;
+  opacity: 0.28;
   background: radial-gradient(
     circle,
-    rgba(161, 161, 170, 0.42) 0%,
-    rgba(113, 113, 122, 0.16) 42%,
-    rgba(161, 161, 170, 0) 70%
+    rgba(212, 212, 216, 0.45) 0%,
+    rgba(113, 113, 122, 0.24) 40%,
+    rgba(212, 212, 216, 0) 74%
   );
   mix-blend-mode: multiply;
-  animation: ambient-flow-c 22s ease-in-out infinite;
+  animation: ambient-flow-c 24s ease-in-out infinite;
 }
 
 /* ---------- Keyframes ---------- */
@@ -90,7 +92,7 @@
   }
 
   .ambient-fx__blob {
-    filter: blur(56px);
+    filter: blur(84px);
   }
 }
 

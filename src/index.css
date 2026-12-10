@@ -2,15 +2,15 @@
   --bg-page: #f3f4f6;
   --bg-surface: #ffffff;
   --bg-tint: #e5e7eb;
-  --bg-deep: #18181b;
-  --bg-mid: #27272a;
-  --bg-slate: #18181b;
-  --text-main: #18181b;
+  --bg-deep: #0a0a0a;
+  --bg-mid: #141414;
+  --bg-slate: #0a0a0a;
+  --text-main: #0a0a0a;
   --text-secondary: #52525b;
   --text-muted: #71717a;
   --text-on-dark: #f4f4f5;
-  --brand-primary: #27272a;
-  --brand-primary-hover: #18181b;
+  --brand-primary: #141414;
+  --brand-primary-hover: #0a0a0a;
   --brand-accent: #52525b;
   --brand-gold: #d4d4d8;
   --brand-tint: #e4e4e7;
@@ -97,13 +97,13 @@ ul {
 .btn--primary {
   background: var(--brand-primary);
   color: #ffffff;
-  box-shadow: 0 6px 18px rgba(39, 39, 42, 0.22);
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.22);
 }
 
 .btn--primary:hover {
   background: var(--brand-primary-hover);
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px rgba(39, 39, 42, 0.3);
+  box-shadow: 0 10px 24px rgba(10, 10, 10, 0.3);
 }
 
 .btn--gold {

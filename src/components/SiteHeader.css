@@ -42,7 +42,7 @@
   place-items: center;
   background: linear-gradient(135deg, var(--bg-deep), var(--brand-primary));
   color: #ffffff;
-  box-shadow: 0 6px 16px rgba(39, 39, 42, 0.25);
+  box-shadow: 0 6px 16px rgba(10, 10, 10, 0.25);
 }
 
 .site-header__brand strong {

@@ -4,7 +4,7 @@
   place-items: center;
   padding: 2rem 1.25rem;
   background:
-    radial-gradient(ellipse 60% 50% at 80% 15%, rgba(39, 39, 42, 0.1), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 80% 15%, rgba(10, 10, 10, 0.1), transparent 55%),
     radial-gradient(ellipse 55% 45% at 15% 85%, rgba(161, 161, 170, 0.1), transparent 55%),
     var(--bg-page);
 }
