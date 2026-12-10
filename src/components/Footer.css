@@ -1,5 +1,5 @@
 .footer {
-  background: var(--bg-emerald-deep);
+  background: var(--bg-deep);
   color: rgba(248, 250, 252, 0.8);
   padding: 4.5rem 0 2.5rem;
 }
@@ -39,7 +39,7 @@
   font-family: var(--font-mono);
   font-size: 0.62rem;
   letter-spacing: 0.2em;
-  color: var(--brand-mint);
+  color: var(--brand-tint);
 }
 
 .footer__brand p {

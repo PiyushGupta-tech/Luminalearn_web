@@ -6,7 +6,7 @@
 
 .shell__hero {
   padding: 3.5rem 0 2.75rem;
-  background: linear-gradient(135deg, var(--bg-emerald-deep), var(--bg-emerald-mid));
+  background: linear-gradient(135deg, var(--bg-deep), var(--bg-mid));
   color: #ffffff;
 }
 

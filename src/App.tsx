@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import "./App.css";
+import { AmbientFx } from "./components/AmbientFx";
 import { CartDrawer } from "./components/CartDrawer";
 import { AuthProvider } from "./context/AuthContext";
 import { CartProvider } from "./context/CartContext";
@@ -43,6 +44,7 @@ export default function App() {
       <CartProvider>
         <WishlistProvider>
           <div className="app">
+            <AmbientFx />
             <ScrollManager />
             <Routes>
               <Route path="/" element={<HomePage />} />

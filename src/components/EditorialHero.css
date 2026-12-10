@@ -1,8 +1,8 @@
 .ed-hero {
   padding: clamp(3rem, 6vw, 5rem) 0 clamp(3.5rem, 7vw, 5.5rem);
   background:
-    radial-gradient(ellipse 60% 50% at 85% 15%, rgba(5, 101, 78, 0.08), transparent 60%),
-    radial-gradient(ellipse 50% 45% at 10% 85%, rgba(245, 158, 11, 0.09), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 85% 15%, rgba(39, 39, 42, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 45% at 10% 85%, rgba(161, 161, 170, 0.09), transparent 55%),
     var(--bg-page);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -20,7 +20,7 @@
   gap: 0.45rem;
   padding: 0.42rem 0.9rem;
   border-radius: 999px;
-  background: var(--brand-mint);
+  background: var(--brand-tint);
   color: var(--brand-primary);
   font-size: 0.8rem;
   font-weight: 700;
@@ -63,7 +63,7 @@
 
 .ed-hero__search:focus-within {
   border-color: var(--brand-primary);
-  box-shadow: 0 0 0 4px rgba(5, 101, 78, 0.12);
+  box-shadow: 0 0 0 4px rgba(39, 39, 42, 0.12);
 }
 
 .ed-hero__search-icon {
@@ -105,7 +105,7 @@
 .ed-hero__tags button:hover {
   border-color: var(--brand-primary);
   color: var(--brand-primary);
-  background: var(--brand-mint);
+  background: var(--brand-tint);
 }
 
 .ed-hero__trust {
@@ -170,7 +170,7 @@
   height: 34px;
   padding: 7px;
   border-radius: 10px;
-  background: var(--brand-mint);
+  background: var(--brand-tint);
   color: var(--brand-primary);
   flex-shrink: 0;
 }
@@ -228,7 +228,7 @@
   flex: 1;
   padding: 1.45rem;
   border-radius: var(--radius-lg);
-  background: linear-gradient(150deg, var(--bg-emerald-deep), var(--bg-emerald-mid));
+  background: linear-gradient(150deg, var(--bg-deep), var(--bg-mid));
   color: #ffffff;
   display: flex;
   flex-direction: column;

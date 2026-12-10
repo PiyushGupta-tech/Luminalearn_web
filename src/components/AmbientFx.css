@@ -1,0 +1,101 @@
+/* Site-wide ambient layer. Decorative only: never intercepts input. */
+.ambient-fx {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  overflow: hidden;
+  contain: layout paint;
+}
+
+/* ---------- Flowing glossy charcoal & silver-grey blur blobs ---------- */
+.ambient-fx__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(68px);
+  will-change: transform;
+  mix-blend-mode: multiply;
+  opacity: 0.34;
+}
+
+.ambient-fx__blob--a {
+  width: 56vmax;
+  height: 56vmax;
+  left: -10vmax;
+  top: -12vmax;
+  background: radial-gradient(
+    circle,
+    rgba(39, 39, 42, 0.5) 0%,
+    rgba(82, 82, 91, 0.24) 38%,
+    rgba(39, 39, 42, 0) 72%
+  );
+  animation: ambient-flow-a 26s ease-in-out infinite;
+}
+
+.ambient-fx__blob--b {
+  width: 52vmax;
+  height: 52vmax;
+  right: -8vmax;
+  bottom: -10vmax;
+  background: radial-gradient(
+    circle,
+    rgba(63, 63, 70, 0.48) 0%,
+    rgba(113, 113, 122, 0.22) 40%,
+    rgba(63, 63, 70, 0) 72%
+  );
+  animation: ambient-flow-b 32s ease-in-out infinite;
+}
+
+.ambient-fx__blob--c {
+  width: 40vmax;
+  height: 40vmax;
+  left: 32%;
+  top: 26%;
+  opacity: 0.24;
+  background: radial-gradient(
+    circle,
+    rgba(161, 161, 170, 0.42) 0%,
+    rgba(113, 113, 122, 0.16) 42%,
+    rgba(161, 161, 170, 0) 70%
+  );
+  mix-blend-mode: multiply;
+  animation: ambient-flow-c 22s ease-in-out infinite;
+}
+
+/* ---------- Keyframes ---------- */
+@keyframes ambient-flow-a {
+  0% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  35% { transform: translate3d(14vw, 10vh, 0) scale(1.14) rotate(8deg); }
+  70% { transform: translate3d(-4vw, 18vh, 0) scale(0.94) rotate(-6deg); }
+  100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+}
+
+@keyframes ambient-flow-b {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  40% { transform: translate3d(-16vw, -12vh, 0) scale(1.12); }
+  75% { transform: translate3d(6vw, -20vh, 0) scale(0.92); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes ambient-flow-c {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(-12vw, 8vh, 0) scale(1.2); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+/* ---------- Responsive + accessibility ---------- */
+@media (max-width: 768px) {
+  .ambient-fx__blob--c {
+    display: none;
+  }
+
+  .ambient-fx__blob {
+    filter: blur(56px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-fx__blob {
+    animation: none;
+  }
+}

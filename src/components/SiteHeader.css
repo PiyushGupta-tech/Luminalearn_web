@@ -40,9 +40,9 @@
   border-radius: 11px;
   display: grid;
   place-items: center;
-  background: linear-gradient(135deg, var(--bg-emerald-deep), var(--brand-primary));
+  background: linear-gradient(135deg, var(--bg-deep), var(--brand-primary));
   color: #ffffff;
-  box-shadow: 0 6px 16px rgba(5, 101, 78, 0.25);
+  box-shadow: 0 6px 16px rgba(39, 39, 42, 0.25);
 }
 
 .site-header__brand strong {
@@ -83,7 +83,7 @@
 
 .site-header__link.is-active {
   color: var(--brand-primary);
-  background: var(--brand-mint);
+  background: var(--brand-tint);
   font-weight: 600;
 }
 
@@ -109,7 +109,7 @@
 .site-header__icon-btn:hover {
   border-color: var(--brand-primary);
   color: var(--brand-primary);
-  background: var(--brand-mint);
+  background: var(--brand-tint);
 }
 
 .site-header__badge {
@@ -182,7 +182,7 @@
 }
 
 .site-header__mobile-inner a.is-active {
-  background: var(--brand-mint);
+  background: var(--brand-tint);
   color: var(--brand-primary);
 }
 

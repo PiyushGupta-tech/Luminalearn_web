@@ -13,7 +13,7 @@
 }
 
 .info-card--highlight {
-  background: linear-gradient(135deg, var(--bg-emerald-deep), var(--bg-emerald-mid));
+  background: linear-gradient(135deg, var(--bg-deep), var(--bg-mid));
   color: #ffffff;
   border: none;
   box-shadow: var(--shadow-lg);
